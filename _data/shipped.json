@@ -1,8 +1,8 @@
 {
-  "generated_on": "2026-11-30",
+  "generated_on": "2026-12-01",
   "merged_by_month": [
     {
-      "merged": 20,
+      "merged": 21,
       "month": "2026-11"
     },
     {
@@ -47,6 +47,12 @@
     }
   ],
   "recent": [
+    {
+      "merged": "2026-11-30",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat(moneta): track eight new forks and split web and desktop apps",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/114"
+    },
     {
       "merged": "2026-11-16",
       "repo": "openedx/edx-lint",
@@ -340,12 +346,6 @@
       "repo": "arbisoft/session-portal-backend",
       "title": "chore: promote dev to stage (django 5.2 and dependency updates)",
       "url": "https://github.com/arbisoft/session-portal-backend/pull/83"
-    },
-    {
-      "merged": "2026-10-20",
-      "repo": "arbisoft/session-portal-backend",
-      "title": "chore(deps): bump remaining backend dependencies",
-      "url": "https://github.com/arbisoft/session-portal-backend/pull/82"
     }
   ]
 }
