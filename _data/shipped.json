@@ -1,6 +1,10 @@
 {
-  "generated_on": "2026-12-03",
+  "generated_on": "2026-12-04",
   "merged_by_month": [
+    {
+      "merged": 4,
+      "month": "2026-12"
+    },
     {
       "merged": 21,
       "month": "2026-11"
@@ -43,6 +47,30 @@
     }
   ],
   "recent": [
+    {
+      "merged": "2026-12-03",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat(health): publish collected snapshots daily for build-scores to score",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/118"
+    },
+    {
+      "merged": "2026-12-03",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat(health): collect a repo-health snapshot from the GitHub API for any org",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/117"
+    },
+    {
+      "merged": "2026-12-03",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "refactor(scoring): move openedx_yaml_compliance into the openedx tenant",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/116"
+    },
+    {
+      "merged": "2026-12-03",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat(tenants): add a draft visibility that nothing public serves",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/115"
+    },
     {
       "merged": "2026-11-30",
       "repo": "UsamaSadiq/OSSvitals",
@@ -318,30 +346,6 @@
       "repo": "UsamaSadiq/OSSvitals",
       "title": "ci: refresh the certifi campaign hourly until 2026-10-23",
       "url": "https://github.com/UsamaSadiq/OSSvitals/pull/71"
-    },
-    {
-      "merged": "2026-10-21",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat: track package upgrade campaigns on the upgrades page",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/70"
-    },
-    {
-      "merged": "2026-10-21",
-      "repo": "arbisoft/session-portal-frontend",
-      "title": "fix(deps): sync package-lock with package.json",
-      "url": "https://github.com/arbisoft/session-portal-frontend/pull/214"
-    },
-    {
-      "merged": "2026-10-20",
-      "repo": "arbisoft/session-portal-backend",
-      "title": "chore: promote stage to main (django 5.2 and dependency updates)",
-      "url": "https://github.com/arbisoft/session-portal-backend/pull/84"
-    },
-    {
-      "merged": "2026-10-20",
-      "repo": "arbisoft/session-portal-backend",
-      "title": "chore: promote dev to stage (django 5.2 and dependency updates)",
-      "url": "https://github.com/arbisoft/session-portal-backend/pull/83"
     }
   ]
 }
