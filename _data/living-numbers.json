@@ -1,16 +1,16 @@
 {
   "all_time": {
     "issue": 148,
-    "pr": 954,
-    "review": 4387
+    "pr": 961,
+    "review": 4388
   },
-  "generated_on": "2026-12-04",
+  "generated_on": "2026-12-05",
   "organizations": 32,
   "repositories": 212,
   "year": {
     "issue": 9,
-    "pr": 177,
-    "review": 178,
+    "pr": 184,
+    "review": 179,
     "year": 2026
   }
 }
