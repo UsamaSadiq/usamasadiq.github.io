@@ -1,8 +1,8 @@
 {
-  "generated_on": "2026-12-04",
+  "generated_on": "2026-12-05",
   "merged_by_month": [
     {
-      "merged": 4,
+      "merged": 9,
       "month": "2026-12"
     },
     {
@@ -47,6 +47,36 @@
     }
   ],
   "recent": [
+    {
+      "merged": "2026-12-04",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat(web): let a tenant open on its own page with its own icons, artwork and font",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/123"
+    },
+    {
+      "merged": "2026-12-04",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat(web): let a tenant set its own colour theme and give necoz its palette",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/122"
+    },
+    {
+      "merged": "2026-12-04",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat(activity): add pull request activity and contributor trends for health tenants",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/121"
+    },
+    {
+      "merged": "2026-12-04",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat(necoz): add necoz-oss as a draft health tenant",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/120"
+    },
+    {
+      "merged": "2026-12-04",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat(web): hide unlisted triage pages and name the tenant's governance body",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/119"
+    },
     {
       "merged": "2026-12-03",
       "repo": "UsamaSadiq/OSSvitals",
@@ -316,36 +346,6 @@
       "repo": "UsamaSadiq/OSSvitals",
       "title": "fix: sign bulletins and issue bodies with the tenant's branding",
       "url": "https://github.com/UsamaSadiq/OSSvitals/pull/78"
-    },
-    {
-      "merged": "2026-10-25",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "docs: make contributing, privacy, config and runbook docs tenant-neutral",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/77"
-    },
-    {
-      "merged": "2026-10-25",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "docs: title the readme as OSSvitals, not an Open edX tool",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/76"
-    },
-    {
-      "merged": "2026-10-22",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat: link upgrades repo names to github and hide empty redundant tab",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/73"
-    },
-    {
-      "merged": "2026-10-22",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat: track uv 0.13.4 and pip 26.2.2 campaigns",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/72"
-    },
-    {
-      "merged": "2026-10-21",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "ci: refresh the certifi campaign hourly until 2026-10-23",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/71"
     }
   ]
 }
