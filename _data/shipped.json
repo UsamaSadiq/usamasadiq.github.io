@@ -1,8 +1,8 @@
 {
-  "generated_on": "2026-12-05",
+  "generated_on": "2026-12-06",
   "merged_by_month": [
     {
-      "merged": 9,
+      "merged": 15,
       "month": "2026-12"
     },
     {
@@ -47,6 +47,42 @@
     }
   ],
   "recent": [
+    {
+      "merged": "2026-12-06",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat: publish the necoz tenant",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/129"
+    },
+    {
+      "merged": "2026-12-06",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat: move openedx and moneta to their own sites with share cards",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/128"
+    },
+    {
+      "merged": "2026-12-06",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat: own sites for tenants with a share card and a shared invites collector",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/127"
+    },
+    {
+      "merged": "2026-12-06",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat: good first issues, readme badges and tenant share cards",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/126"
+    },
+    {
+      "merged": "2026-12-05",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat(web): give tenants their own voice and fix small-org rough edges",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/124"
+    },
+    {
+      "merged": "2026-12-05",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "ci: preview a draft tenant at its own unlisted host",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/125"
+    },
     {
       "merged": "2026-12-04",
       "repo": "UsamaSadiq/OSSvitals",
@@ -310,42 +346,6 @@
       "repo": "UsamaSadiq/OSSvitals",
       "title": "feat(fleet): register tenants from one index and collect every fleet org",
       "url": "https://github.com/UsamaSadiq/OSSvitals/pull/83"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "refactor(fleet): turn moneta into a reusable fleet kind with per-tenant signals",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/82"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat(moneta): judge fork status by upstream release gap",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/81"
-    },
-    {
-      "merged": "2026-10-27",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat: add the favicon and social preview image to every site",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/80"
-    },
-    {
-      "merged": "2026-10-27",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat(maintenance): serve data from r2 and refresh changed repos between daily runs",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/74"
-    },
-    {
-      "merged": "2026-10-27",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat: add feedback links for dashboards and mcp, and a dashboard request form",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/79"
-    },
-    {
-      "merged": "2026-10-25",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "fix: sign bulletins and issue bodies with the tenant's branding",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/78"
     }
   ]
 }
