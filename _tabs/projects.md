@@ -188,10 +188,10 @@ A selection of work I have led or owned, organized by impact. The flagship Open 
       <h3 class="project-title">OSSvitals: repository health for open-source organizations</h3>
     </div>
     <p class="project-description">
-      A public dashboard that grades every repository in a GitHub organisation on nine health metrics, every day, with every weight and threshold published. Each organisation is a tenant with its own scoring configuration. Open edX, with 169 repositories, was the first tenant; Moneta, a drift tracker for Pressingly's forks, is the second; Necoz, a small open-source community building TypeScript and Rust developer tools, is the first open-source community beyond Open edX. I rebuilt the Open edX Repo Health checks and built OSSvitals on top of them. Repo Health itself was started by Jeremy Bowman and the edX Architecture team, and the upgrade waves behind it were carried by the Arbisoft BOM squad.
+      A public dashboard that grades every repository in a GitHub organisation on a set of health metrics, every day, with every weight and threshold published. Each organisation is a tenant with its own scoring configuration. Open edX was the first tenant; Moneta, a drift tracker for Pressingly's forks, is the second; Necoz, a small open-source community building TypeScript and Rust developer tools, is the first open-source community beyond Open edX. I rebuilt the Open edX Repo Health checks and built OSSvitals on top of them. Repo Health itself was started by Jeremy Bowman and the edX Architecture team, and the upgrade waves behind it were carried by the Arbisoft BOM squad.
     </p>
     <ul>
-      <li><strong>Problem:</strong> more than 150 repositories upgrade in step, but the map of how they depend on each other lived in people's heads.</li>
+      <li><strong>Problem:</strong> Open edX's repositories upgrade in step, but the map of how they depend on each other lived in people's heads.</li>
       <li><strong>Design:</strong> three GitHub Actions workflows (run checks, compute scores, flag stale data) feeding a static site. No runtime API calls, so no rate limits and no tokens in the browser.</li>
       <li><strong>Finding:</strong> the first thing it showed was that more than half of the automated upgrade bot's pull requests were closed without merging.</li>
       <li><strong>Views:</strong> overview and grades, At Risk, Upgrades by migration wave, and a redundant PR view for the Maintenance Working Group.</li>
