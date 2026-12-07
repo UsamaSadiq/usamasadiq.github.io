@@ -9,7 +9,7 @@ categories:
     badges:
       - name: "Open edX Core Contributor"
         icon: "/assets/img/openedx-core-contributor-badge.svg"
-        description: "Recognized Core Contributor and Open Source Maintainer in the Open edX ecosystem, running platform-wide upgrades across 150+ repositories"
+        description: "Recognized Core Contributor and Open Source Maintainer in the Open edX ecosystem, running platform-wide upgrades across the ecosystem"
         url: "https://openedx.org/"
 
       - name: "Open edX Working Group Member"
