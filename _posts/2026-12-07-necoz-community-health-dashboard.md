@@ -4,13 +4,13 @@ title: "A Health Dashboard for a Small Open-Source Community: Building Necoz on 
 date: 2026-12-07 10:00:00 +0500
 categories: [open-source, ossvitals]
 tags: [ossvitals, necoz, github-actions, typescript, community, dashboard, cloudflare]
-description: "OSSvitals was built for 170 Open edX repositories. Its first community tenant has four. What changed when the question moved from 'which repos are at risk?' to 'how is our community doing?'"
+description: "OSSvitals was built for 170 Open edX repositories. Its first community beyond Open edX has four. What changed when the question moved from 'which repos are at risk?' to 'how is our community doing?'"
 image:
   path: /assets/img/posts/necoz-share.png
   alt: The Necoz link-preview card from necoz.ossvitals.org
 ---
 
-OSSvitals started as a health dashboard for the Open edX organization: around 170 repositories, a Maintenance Working Group, and a daily question of which repositories are falling behind. This month it got its first community tenant, [Necoz](https://github.com/necoz-oss), and the dashboard is now public at **[necoz.ossvitals.org](https://necoz.ossvitals.org)**.
+OSSvitals started as a health dashboard for the Open edX organization: around 170 repositories, a Maintenance Working Group, and a daily question of which repositories are falling behind. This month it added its first open-source community beyond Open edX, [Necoz](https://github.com/necoz-oss), and the dashboard is now public at **[necoz.ossvitals.org](https://necoz.ossvitals.org)**.
 
 Necoz is a small open-source collective run by [nyaomaru](https://dev.to/nyaomaru), with its community on [DEV](https://dev.to/necoz). It builds developer tools: [is-kit](https://github.com/necoz-oss/is-kit) (composable TypeScript type guards), [changelog-bot](https://github.com/necoz-oss/changelog-bot), [type-tune](https://github.com/necoz-oss/type-tune) and [safe-paste](https://github.com/necoz-oss/safe-paste). Four active repositories, one maintainer carrying most of them, and a motto that fits: *Small. Simple. Useful.*
 
