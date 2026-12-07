@@ -23,7 +23,7 @@ Beyond the packages above, most of my open-source time goes to maintenance that 
 
 - Python 3.8 to 3.12 and Django 3.2 to 4.2 to 5.2 upgrades across the Open edX organization, with reusable codemods
 - Travis CI, Jenkins and CircleCI to GitHub Actions migrations, with self-hosted autoscaling runners on EKS
-- eMudhra CA key-compromise response (October 2026): drove the certifi / uv / pip upgrade across every backend Open edX repository, 118 pull requests in 82 repositories, with security releases ready within 48 hours of disclosure
+- eMudhra CA key-compromise response (October 2026): ran the community bulk-upgrade job for certifi, uv and pip, reviewed 40 of the 118 pull requests across 82 repositories and hand-fixed the ones the job could not patch; security releases were ready within 48 hours of disclosure
 - Member of the Open edX Maintenance Working Group and the edx-platform Working Group
 
 ## Upstream, outside Open edX
