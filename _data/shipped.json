@@ -1,8 +1,8 @@
 {
-  "generated_on": "2026-12-06",
+  "generated_on": "2026-12-07",
   "merged_by_month": [
     {
-      "merged": 15,
+      "merged": 20,
       "month": "2026-12"
     },
     {
@@ -47,6 +47,36 @@
     }
   ],
   "recent": [
+    {
+      "merged": "2026-12-07",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "docs: add a run your own section to the readme",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/131"
+    },
+    {
+      "merged": "2026-12-07",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "fix(necoz): publish the good first issues page",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/130"
+    },
+    {
+      "merged": "2026-12-07",
+      "repo": "UsamaSadiq/usamasadiq.github.io",
+      "title": "fix: describe necoz as the first community beyond open edx",
+      "url": "https://github.com/UsamaSadiq/usamasadiq.github.io/pull/9"
+    },
+    {
+      "merged": "2026-12-07",
+      "repo": "UsamaSadiq/usamasadiq.github.io",
+      "title": "feat(blog): add the necoz community dashboard post",
+      "url": "https://github.com/UsamaSadiq/usamasadiq.github.io/pull/8"
+    },
+    {
+      "merged": "2026-12-07",
+      "repo": "UsamaSadiq/usamasadiq.github.io",
+      "title": "docs: add necoz to the ossvitals project",
+      "url": "https://github.com/UsamaSadiq/usamasadiq.github.io/pull/7"
+    },
     {
       "merged": "2026-12-06",
       "repo": "UsamaSadiq/OSSvitals",
@@ -316,36 +346,6 @@
       "repo": "UsamaSadiq/OSSvitals",
       "title": "feat(fleet): show which of our patches upstream already has",
       "url": "https://github.com/UsamaSadiq/OSSvitals/pull/88"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat(fleet): flag upstream advisories in CISA's known exploited catalog",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/87"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat(fleet): watch upstream licence files for changes",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/86"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat(web): add the fleet signals panel and gate pages on the manifest",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/85"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat(fleet): publish exact signal surfaces, settings and status rules in the manifest",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/84"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat(fleet): register tenants from one index and collect every fleet org",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/83"
     }
   ]
 }
