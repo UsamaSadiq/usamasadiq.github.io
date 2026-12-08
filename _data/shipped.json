@@ -1,8 +1,8 @@
 {
-  "generated_on": "2026-12-07",
+  "generated_on": "2026-12-08",
   "merged_by_month": [
     {
-      "merged": 20,
+      "merged": 25,
       "month": "2026-12"
     },
     {
@@ -47,6 +47,36 @@
     }
   ],
   "recent": [
+    {
+      "merged": "2026-12-07",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "test: use neutral placeholder names in tenant examples",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/132"
+    },
+    {
+      "merged": "2026-12-07",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "chore: remove the placeholder site",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/133"
+    },
+    {
+      "merged": "2026-12-07",
+      "repo": "UsamaSadiq/usamasadiq.github.io",
+      "title": "fix: lead the resume with the lifetime pr tally, then open edx",
+      "url": "https://github.com/UsamaSadiq/usamasadiq.github.io/pull/13"
+    },
+    {
+      "merged": "2026-12-07",
+      "repo": "UsamaSadiq/usamasadiq.github.io",
+      "title": "fix: drop counts that go stale from site copy",
+      "url": "https://github.com/UsamaSadiq/usamasadiq.github.io/pull/12"
+    },
+    {
+      "merged": "2026-12-07",
+      "repo": "UsamaSadiq/usamasadiq.github.io",
+      "title": "fix: use a personal share card for link previews",
+      "url": "https://github.com/UsamaSadiq/usamasadiq.github.io/pull/11"
+    },
     {
       "merged": "2026-12-07",
       "repo": "UsamaSadiq/OSSvitals",
@@ -316,36 +346,6 @@
       "repo": "UsamaSadiq/OSSvitals",
       "title": "fix(fleet): forecast conflicts against the app's release line",
       "url": "https://github.com/UsamaSadiq/OSSvitals/pull/93"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "fix(fleet): count advisories since the upstream code we ship on the commits basis",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/92"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat(fleet): add EPSS scores to known exploited advisories",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/91"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat(fleet): show upstream contributor concentration and release cadence",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/90"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat(fleet): flag migration clashes and breaking release notes before a sync",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/89"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat(fleet): show which of our patches upstream already has",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/88"
     }
   ]
 }
