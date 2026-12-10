@@ -312,10 +312,10 @@ A selection of work I have led or owned, organized by impact. The flagship Open 
   <div class="project-card">
     <div class="project-header">
       <div class="project-icon">🤖</div>
-      <h3 class="project-title">MCP Server Implementations</h3>
+      <h3 class="project-title">MCP server extensions</h3>
     </div>
     <p class="project-description">
-      Built and shipped Model Context Protocol (MCP) servers for SurfSense, Plane, and Outline with mPass support, enabling AI coding tools to interact with these services natively.
+      Built the Outline Model Context Protocol (MCP) server on an MIT-licensed tool set and extended the Plane and SurfSense servers for production: mPass single sign-on, a stateless execute-tool proxy, tool filtering and hardening, so AI tools can work with these services directly.
     </p>
     <div class="project-tech">
       <span class="tech-tag">MCP</span>

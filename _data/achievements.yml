@@ -9,7 +9,7 @@ categories:
     badges:
       - name: "Open edX Core Contributor"
         icon: "/assets/img/openedx-core-contributor-badge.svg"
-        description: "Recognized Core Contributor and Open Source Maintainer in the Open edX ecosystem, running platform-wide upgrades across 150+ repositories"
+        description: "Open edX Core Contributor since January 2025 and named maintainer of five Open edX packages; member of the squad behind the platform-wide Python and Django upgrades"
         url: "https://openedx.org/"
 
       - name: "Open edX Working Group Member"
@@ -19,7 +19,7 @@ categories:
 
       - name: "Pressingly FOSS Contributor"
         icon: "https://avatars.githubusercontent.com/u/112745038?s=200&v=4"
-        description: "Built mpass-auth-proxy and contributed MCP server implementations across the Pressingly FOSS bundle (Twenty, Plane, Outline, Penpot, SurfSense)"
+        description: "Built mpass-auth-proxy, the single sign-on layer across the Pressingly FOSS bundle (Twenty, Plane, Outline, Penpot, SurfSense), built the Outline MCP server and extended the Plane and SurfSense MCP servers"
         url: "https://github.com/Pressingly"
 
   - name: "Leadership and Speaking"
