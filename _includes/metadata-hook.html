@@ -1,0 +1,33 @@
+{% if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "{{ site.url }}/#person",
+  "name": {{ site.social.name | jsonify }},
+  "url": "{{ site.url }}/",
+  "image": "{{ site.url }}{{ site.avatar | default: '/assets/img/avatar.jpg' }}",
+  "jobTitle": "Principal Software Engineer",
+  "description": "Open edX Core Contributor, maintainer of five Open edX packages and builder of OSSvitals.",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Arbisoft",
+    "url": "https://www.arbisoft.com"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Information Technology University, Lahore"
+  },
+  "homeLocation": {
+    "@type": "Place",
+    "name": "Lahore, Pakistan"
+  },
+  "knowsAbout": ["Open edX", "Python", "Django", "Open-source maintenance", "Model Context Protocol", "AWS"],
+  "sameAs": [
+    "https://github.com/UsamaSadiq",
+    "https://www.linkedin.com/in/meharusama",
+    "{{ site.url }}/"
+  ]
+}
+</script>
+{% endif %}
