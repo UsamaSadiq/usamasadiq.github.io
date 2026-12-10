@@ -1,7 +1,7 @@
 ---
 layout: home
 icon: fas fa-blog
-order: 5
+order: 7
 ---
 
 # 📝 Blog Posts

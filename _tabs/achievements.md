@@ -2,7 +2,7 @@
 layout: page
 title: Achievements
 icon: fas fa-trophy
-order: 6
+order: 8
 ---
 
 <div class="achievements-container">

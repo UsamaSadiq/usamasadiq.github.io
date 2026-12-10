@@ -2,7 +2,7 @@
 layout: page
 title: Contact
 icon: fas fa-envelope-square
-order: 7
+order: 9
 permalink: /contact/
 ---
 
