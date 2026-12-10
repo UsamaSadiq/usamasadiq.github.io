@@ -1,8 +1,8 @@
 {
-  "generated_on": "2026-12-09",
+  "generated_on": "2026-12-10",
   "merged_by_month": [
     {
-      "merged": 25,
+      "merged": 26,
       "month": "2026-12"
     },
     {
@@ -47,6 +47,12 @@
     }
   ],
   "recent": [
+    {
+      "merged": "2026-12-10",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "fix: close the ossvitals gaps for the backstage deprecation",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/135"
+    },
     {
       "merged": "2026-12-07",
       "repo": "UsamaSadiq/OSSvitals",
@@ -340,12 +346,6 @@
       "repo": "UsamaSadiq/OSSvitals",
       "title": "ci(data): schema-check every tenant's views before the r2 upload",
       "url": "https://github.com/UsamaSadiq/OSSvitals/pull/94"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "fix(fleet): forecast conflicts against the app's release line",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/93"
     }
   ]
 }
