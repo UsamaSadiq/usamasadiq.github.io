@@ -1,8 +1,8 @@
 {
-  "generated_on": "2026-12-10",
+  "generated_on": "2026-12-11",
   "merged_by_month": [
     {
-      "merged": 26,
+      "merged": 27,
       "month": "2026-12"
     },
     {
@@ -47,6 +47,12 @@
     }
   ],
   "recent": [
+    {
+      "merged": "2026-12-10",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "test(web): refresh the components and repo detail baselines",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/136"
+    },
     {
       "merged": "2026-12-10",
       "repo": "UsamaSadiq/OSSvitals",
@@ -340,12 +346,6 @@
       "repo": "UsamaSadiq/OSSvitals",
       "title": "refactor(web): parameterise the health tenant by org",
       "url": "https://github.com/UsamaSadiq/OSSvitals/pull/95"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "ci(data): schema-check every tenant's views before the r2 upload",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/94"
     }
   ]
 }
