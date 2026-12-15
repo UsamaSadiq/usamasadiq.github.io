@@ -1,8 +1,8 @@
 {
-  "generated_on": "2026-12-14",
+  "generated_on": "2026-12-15",
   "merged_by_month": [
     {
-      "merged": 27,
+      "merged": 28,
       "month": "2026-12"
     },
     {
@@ -47,6 +47,12 @@
     }
   ],
   "recent": [
+    {
+      "merged": "2026-12-15",
+      "repo": "UsamaSadiq/OSSvitals",
+      "title": "feat(health): let a tenant name its repos, and a personal account be one",
+      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/139"
+    },
     {
       "merged": "2026-12-10",
       "repo": "UsamaSadiq/OSSvitals",
@@ -340,12 +346,6 @@
       "repo": "UsamaSadiq/OSSvitals",
       "title": "feat(mcp): expose carried patches and upgrade risk for fleet apps",
       "url": "https://github.com/UsamaSadiq/OSSvitals/pull/96"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "refactor(web): parameterise the health tenant by org",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/95"
     }
   ]
 }
