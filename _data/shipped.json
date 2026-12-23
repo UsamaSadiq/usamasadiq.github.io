@@ -1,8 +1,8 @@
 {
-  "generated_on": "2026-12-22",
+  "generated_on": "2026-12-23",
   "merged_by_month": [
     {
-      "merged": 28,
+      "merged": 29,
       "month": "2026-12"
     },
     {
@@ -42,11 +42,17 @@
       "month": "2026-01"
     },
     {
-      "merged": 4,
+      "merged": 2,
       "month": "2025-12"
     }
   ],
   "recent": [
+    {
+      "merged": "2026-12-22",
+      "repo": "openedx/edx-django-utils",
+      "title": "docs: assign usamasadiq as repo maintainer and reviewer",
+      "url": "https://github.com/openedx/edx-django-utils/pull/574"
+    },
     {
       "merged": "2026-12-15",
       "repo": "UsamaSadiq/OSSvitals",
@@ -340,12 +346,6 @@
       "repo": "UsamaSadiq/OSSvitals",
       "title": "ci(health): run build-scores and collect-maintenance per health tenant",
       "url": "https://github.com/UsamaSadiq/OSSvitals/pull/97"
-    },
-    {
-      "merged": "2026-10-31",
-      "repo": "UsamaSadiq/OSSvitals",
-      "title": "feat(mcp): expose carried patches and upgrade risk for fleet apps",
-      "url": "https://github.com/UsamaSadiq/OSSvitals/pull/96"
     }
   ]
 }
