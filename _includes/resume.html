@@ -13,7 +13,9 @@ infrastructure</strong> on AWS and Google Cloud with backend engineering
 and AI application platforms in Python and Django. Takes ownership of
 the full path to production, including <strong>infrastructure, CI/CD
 pipelines, releases and rollback, monitoring, security, on-call support
-and incident response</strong>.</p>
+and incident response</strong>. Works <strong>agent-first</strong>,
+using custom AI agents for development, code review, upgrades and
+releases, with human approval before production changes.</p>
 <p><strong>DevOps work across projects:</strong></p>
 <ul>
 <li><strong><a href="https://github.com/Pressingly">Moneta</a>
@@ -55,6 +57,9 @@ Framework, FastAPI, Celery, Scrapy, REST API design<br />
 integration, <strong>Model Context Protocol (MCP) server
 architecture</strong>, OAuth-gated MCP proxies, AI-assisted development
 pipelines<br />
+<strong>AI-Assisted Engineering:</strong> Claude Code (custom agents,
+commands, skills and hooks), OpenCode, GitHub Copilot, multi-agent
+workflows, adversarial AI code review, human approval gates<br />
 <strong>Cloud &amp; DevOps:</strong> AWS (ECS, EKS, Lambda, API Gateway,
 RDS, Aurora, S3, CloudWatch, Secrets Manager, IAM), GCP (GKE), Docker,
 Docker Compose, Kubernetes, ArgoCD, Ansible, Terraform (deployment
@@ -138,6 +143,18 @@ leave.</li>
 href="https://github.com/Pressingly/chatwoot-autoreply-bot">LLM
 auto-reply service</a> for customer chat in FastAPI, with signed and
 deduplicated webhooks.</li>
+<li>Built shared Claude Code tooling for the Moneta platform, with
+<strong>18 specialist agents and 28 reusable commands</strong>. They
+cover app onboarding, building MCP servers, database migrations, staging
+deployments, production syncs and upstream upgrades.</li>
+<li>Built a Slack-driven agent that investigates bug reports and
+prepares fixes. It stops for human approval before every merge and
+production deployment, and its guard rules deny merge commands and
+access to production hosts.</li>
+<li>Built an AI-assisted workflow for upgrading forked apps to new
+upstream releases. Scripts handle the repeatable Git steps, agents
+resolve conflicts and review the result, and changes to MCP tools are
+flagged before release.</li>
 <li>Recognized company-wide for leading a first production application
 release in 2026.</li>
 </ul>
@@ -310,6 +327,11 @@ edX Development: The Repo Health Dashboard” with Muhammad Soban Javed at
 the Open edX Conference 2024 (July), Stellenbosch, South Africa (<a
 href="https://www.youtube.com/watch?v=kbt5n8Erv-s">talk
 recording</a>).</li>
+<li><strong>Meetup speaker:</strong> “Observe, Connect, Act: an agent
+loop for open source maintenance” at AI Tinkerers Lahore (Oct 2026): the
+OSSVitals dashboard, repository health data over MCP, and an automated
+remediation skill. Also organised an AI Tinkerers Lahore session on
+behalf of Arbisoft as sponsor.</li>
 </ul>
 <hr />
 <h2 id="recognition">Recognition</h2>
