@@ -7,28 +7,32 @@ href="https://github.com/UsamaSadiq">github.com/UsamaSadiq</a> · <a
 href="https://linkedin.com/in/meharusama">linkedin.com/in/meharusama</a></p>
 <hr />
 <h2 id="professional-summary">Professional Summary</h2>
-<p>Principal Software Engineer with 8 years building production backend
-systems, cloud-native infrastructure, and AI application platforms in
-Python and Django. Open edX contributor since 2019 and Core Contributor
-since January 2025, with <strong>800+ merged pull requests across 140+
-Open edX repositories</strong> (82 of them in 2025), <strong>1,600+ pull
-requests from other contributors reviewed</strong>, and six Open edX
-packages maintained as named owner. Member of the squad behind the
-ecosystem-wide Python, Django, and CI/CD upgrades, authoring generic
-codemods for them. In the first half of 2026 led two teams to their
-first production releases: <span class="public">an enterprise
-client’s</span> AI document-validation system on AWS (ECS + Lambda +
-Bedrock) and <span class="public">a client’s</span> self-hosted five-app
-platform, including three <strong>Model Context Protocol (MCP)
-servers</strong> (Outline, Plane, SurfSense) extended for production.
-Combines deep backend engineering with hands-on DevOps; repeatedly
-trusted to take systems from prototype to first production release and
-to integrate LLM capabilities into live products.</p>
+<p>Principal Software Engineer with 8 years of experience building
+production backend systems, cloud infrastructure and AI application
+platforms in Python and Django. Currently architects and leads the <a
+href="https://github.com/Pressingly">Moneta</a> self-hosted application
+platform, where the team maintains <strong>16 open-source
+applications</strong>. The work covers the full DevOps lifecycle: single
+sign-on, the Docker Compose platform, Traefik routing, PostgreSQL,
+message queue and object storage services, CI/CD pipelines,
+staging-to-production releases, upstream version upgrades, security
+patching, data migrations, and the rollout to Google Kubernetes Engine
+with ArgoCD.</p>
+<p>In the first half of 2026, led two teams to their first production
+releases: Moneta, and <span class="public">an enterprise client’s</span>
+AI document-validation system on AWS (ECS, Lambda and Bedrock). Also
+delivered two independent DevOps contracts on AWS in 2025. Open edX
+contributor since 2019 and Core Contributor since January 2025, with
+<strong>800+ merged pull requests across 140+ Open edX
+repositories</strong>, <strong>1,600+ pull requests from other
+contributors reviewed</strong>, and six packages maintained as named
+owner. Experienced in on-call work, incident response, and migrations on
+live tables of up to 1.93 billion rows.</p>
 <hr />
 <h2 id="core-skills">Core Skills</h2>
 <p><strong>Languages:</strong> Python, Bash, TypeScript, SQL<br />
 <strong>Backend &amp; Frameworks:</strong> Django, Django REST
-Framework, Celery, Scrapy, REST API design<br />
+Framework, FastAPI, Celery, Scrapy, REST API design<br />
 <strong>AI / ML Infrastructure:</strong> AWS Bedrock, LLM tool-calling
 integration, <strong>Model Context Protocol (MCP) server
 architecture</strong>, OAuth-gated MCP proxies, AI-assisted development
@@ -62,6 +66,63 @@ Software Engineer (2018 – 2021)</em></p>
 Engineer and Cloud / AI Application Architect, leading production
 delivery across AI, DevOps, and large-scale open-source engagements for
 enterprise clients.</p>
+<p><strong>Self-Hosted Open-Source Application Platform (<a
+href="https://github.com/Pressingly">Moneta</a>): Platform Architect and
+Team Lead</strong> · <em>Apr 2026 – Present</em></p>
+<ul>
+<li>Architected and led delivery of a multi-tenant, self-hosted
+application platform with a team of six. The first production release
+had five open-source apps, and the platform team now maintains 16:
+Plane, Outline, Docmost, Penpot, Twenty CRM, Zammad, Chatwoot, Mautic,
+ERPNext, Frappe HR, Frappe CRM, Raven, Zulip, Buzz, Presenton and Open
+Notebook.</li>
+<li>Own the Docker Compose platform that runs the full stack on a
+client’s server, including Traefik routing and TLS, the sign-in gateway,
+PostgreSQL, Valkey, RabbitMQ and S3-compatible storage. Built the setup
+tooling that lets each client choose which apps to run and add more
+later on a running server.</li>
+<li>Run the release process from sandbox to staging to production with
+versioned container images. Keep the forked apps current with their
+upstream releases and apply security fixes, including backports when an
+upstream release is not yet available.</li>
+<li>Contribute to the Google Kubernetes Engine and ArgoCD rollout.
+Brought Mautic, Chatwoot and Zulip to the GKE environment, upgraded
+RabbitMQ from 4.2 to 4.3 in two verified steps, and wrote the runbook
+for switching on a new tenant.</li>
+<li>Improved CI and production reliability. Split a 92-minute serial
+test job into parallel jobs with eight test slices, and fixed a
+production storage limit that was blocking new app rollouts.</li>
+<li>Root-caused a multi-version database upgrade that failed on staging
+before it reached production, and made the service refuse to start on a
+half-upgraded database.</li>
+<li>Built re-runnable data migrations from Confluence to Outline, Jira
+to Plane, HubSpot to Twenty, and Outline to Docmost. They keep page
+hierarchy, authorship and comments where the source has them. The newest
+one adds dry runs, backup checks, verification and rollback.</li>
+<li>Built the single sign-on layer on OIDC and AWS Cognito, including
+its <a href="https://github.com/Pressingly/mpass-auth-proxy">auth proxy
+service</a>. Hardened it across seven apps so that each one accepts
+identity only from the gateway and verifies the token itself.</li>
+<li>Built the <a
+href="https://github.com/Pressingly/outline-mcp-server">Outline</a>, <a
+href="https://github.com/Pressingly/zammad-mcp-server">Zammad</a> and <a
+href="https://github.com/Pressingly/docmost-mcp-server">Docmost</a> MCP
+servers, and extended the <a
+href="https://github.com/Pressingly/plane-mcp-server">Plane</a> and <a
+href="https://github.com/Pressingly/surfsense-mcp-server">SurfSense</a>
+servers. Every AI action runs with the caller’s own permissions through
+per-user tokens.</li>
+<li>Built an access gateway and tunnel agent, now in staging, that lets
+external AI clients reach a customer’s private MCP servers. It includes
+user consent, revocable grants and automatic cut-off for people who
+leave.</li>
+<li>Built an <a
+href="https://github.com/Pressingly/chatwoot-autoreply-bot">LLM
+auto-reply service</a> for customer chat in FastAPI, with signed and
+deduplicated webhooks.</li>
+<li>Recognized company-wide for leading a first production application
+release in 2026.</li>
+</ul>
 <p><strong>Enterprise AI Document Validation Platform: Senior Cloud
 Architect and Lead Backend Engineer</strong> · <em>2025 – 2026</em></p>
 <ul>
@@ -75,34 +136,8 @@ pipeline (Test, Build, Deploy) to ECS.</li>
 <li>Integrated an LLM capability for automated document verification,
 shipping the in-production AI feature layer of the product.</li>
 <li>Recognized company-wide for leading the team’s first production
-application release; credited by the client project lead as the bridge
+application release. The client project lead described me as the bridge
 across the AI, backend, and frontend layers.</li>
-</ul>
-<p><strong>Self-Hosted Open-Source Application Platform (Moneta):
-Platform Architect and Team Lead</strong> · <em>2026</em></p>
-<ul>
-<li>Architected and led delivery of a self-hosted platform bundling five
-open-source applications (Outline, Plane, Penpot, SurfSense, Twenty CRM)
-with a team of six.</li>
-<li>Designed multi-tenant OIDC / Cognito authentication and a Docker
-Compose plus GKE-with-ArgoCD deployment topology across staging and
-production, enforcing a branch-based promotion strategy.</li>
-<li><strong>Built the Outline MCP server and extended the Plane and
-SurfSense servers for production:</strong> Cognito / OIDC single
-sign-on, a stateless execute-tool proxy for HTTP MCP clients, tool
-allow-lists with read-only and destructive hints, and token-refresh and
-internal-route hardening. Built Outline on FastMCP v3 and an
-MIT-licensed tool set; kept the Plane fork in step with the vendor’s
-upstream releases.</li>
-<li>Built a content-migration tool that preserved page hierarchy,
-formatting, images, diagrams, threaded comments, and original authorship
-for a clean production cutover, and re-runnable Jira-to-Plane migration
-tooling on PostgreSQL.</li>
-<li>Root-caused a multi-version database upgrade that failed on staging
-before it reached production, and made the service refuse to start on a
-half-upgraded database.</li>
-<li>Recognized company-wide for leading a first production application
-release (2026).</li>
 </ul>
 <p><strong>External Grading Event-Bus Migration (Open edX, Axim-funded):
 Technical Lead</strong> · <em>2025</em></p>
@@ -110,9 +145,11 @@ Technical Lead</strong> · <em>2025</em></p>
 <li>Took over a stalled cross-organization initiative and delivered the
 migration of external grading from legacy polling to an event-driven,
 Kafka event-bus architecture.</li>
-<li>Implemented custom signals, viewsets, and comprehensive test
-coverage; shipped a backward-compatible solution released in the Open
-edX Ulmo release and published to PyPI.</li>
+<li>Implemented custom signals, viewsets and comprehensive test coverage
+in <a
+href="https://github.com/openedx/edx-submissions/pull/319">edx-submissions</a>.
+The backward-compatible solution shipped in the Open edX Ulmo release
+and was published to PyPI.</li>
 <li>Authored community testing documentation that external contributors
 used to independently validate the migration.</li>
 </ul>
@@ -126,19 +163,26 @@ repositories. Authored generic codemods and reusable “modernizer”
 tooling, and led three parallel workstreams (Node 20, Python 3.11,
 devstack deprecation).</li>
 <li>Delivered platform migrations: translation API v2 → v3,
-Elasticsearch → OpenSearch, CI Jenkins → GitHub Actions, and
-GitHub-sourced dependencies → PyPI.</li>
-<li>Owned production deployments for edX / 2U (GoCD with AMI deploy and
-rollback for core services); retained past a general contractor
-wind-down specifically to lead the full knowledge-transfer handover to
-the incoming vendor team.</li>
-<li>Shipped index migrations on live MySQL production tables of ~66M,
-~140M and ~1.93B rows for Django 5.2, tested first on a production
-replica; the ~140M-row migration ran in about 4 seconds without locking
-the table.</li>
-<li>Served as on-call engineer in the edX team’s rotation, and changed
-the pipeline so critical changes are always tested on a sandbox instance
-before production.</li>
+Elasticsearch → OpenSearch, and GitHub-sourced dependencies → PyPI.
+Moved CI from Jenkins to GitHub Actions, running on Kubernetes-managed
+AWS runners with dynamic autoscaling.</li>
+<li>Owned production deployments for edX and 2U core services, using
+GoCD with AMI-based deploy and rollback. Was retained past a general
+contractor wind-down specifically to lead the full knowledge-transfer
+handover to the incoming vendor team.</li>
+<li>Shipped index migrations for Django 5.2 on live MySQL production
+tables of <a
+href="https://github.com/openedx/openedx-platform/pull/36702">~66
+million</a>, <a
+href="https://github.com/openedx/openedx-platform/pull/36708">~140
+million</a> and <a
+href="https://github.com/openedx/openedx-platform/pull/36716">~1.93
+billion</a> rows, after testing the approach on a production replica.
+The migration on the 140-million-row table ran in about 4 seconds
+without locking it.</li>
+<li>Served as on-call engineer in the edX team’s rotation. Changed the
+pipeline so that critical changes are always tested on a sandbox
+instance before production.</li>
 <li>Used Terraform to provision deployment pipelines, and worked with
 Ansible pipelines.</li>
 <li>Authored and reviewed code across multiple core Open edX
@@ -154,59 +198,95 @@ Arbisoft)</h3>
 <p><strong>Covent (formerly Dispo Genius): DevOps Engineer,
 contract</strong> · <em>Oct 2025 – Dec 2025</em></p>
 <ul>
-<li>Owned AWS production infrastructure (ECS Fargate, ALB, RDS / Aurora,
-S3, CloudWatch) with branch-restricted, service-level GitHub Actions
-deployments and dry runs; right-sized RDS, planned Aurora Serverless v2,
-and hardened Secrets Manager isolation, VPCs and security groups.</li>
+<li>Took full ownership of the AWS production infrastructure for an
+AI-based CRM platform serving the US housing market, covering ECS
+Fargate, Lambda, API Gateway, load balancing, RDS and Aurora, S3 and
+CloudWatch.</li>
+<li>Improved the GitHub Actions delivery pipelines with automated
+testing gates, optimized Docker images, dry runs, and branch-restricted
+deployments for each service. This reduced deployment time and made
+releases more reliable.</li>
+<li>Reviewed the AWS architecture, right-sized RDS to reduce running
+costs, and planned the move to Aurora Serverless v2.</li>
+<li>Hardened security by isolating secrets for each environment in
+Secrets Manager and tightening VPCs and security groups. Added
+CloudWatch dashboards and infrastructure-as-code patterns for repeatable
+deployments.</li>
+<li>Delivered the improved infrastructure and pipelines to the client’s
+team at the end of the contract.</li>
 </ul>
 <p><strong>Code Khalaq: DevOps Engineer, contract</strong> · <em>Apr
 2025 – Oct 2025</em></p>
 <ul>
-<li>Owned cloud infrastructure, deployments and production reliability
-for a healthcare-domain platform on AWS (ECS, RDS, S3, CloudWatch), with
-GitHub Actions CI/CD, automated container builds, and secrets in SSM
-Parameter Store and Secrets Manager.</li>
-</ul>
-<hr />
-<h2 id="selected-projects">Selected Projects</h2>
-<ul>
-<li><strong>MCP Servers:</strong> built the Outline MCP server (on an
-MIT-licensed tool set) and extended open-source Plane and SurfSense
-servers with OAuth / Cognito-gated single sign-on and a stateless
-execute-tool proxy for multi-tenant self-hosted applications.</li>
-<li><strong>CI Infrastructure Migration and Auto-Scaling:</strong>
-migrated CI from Jenkins to Kubernetes-managed AWS runners with dynamic
-autoscaling via GitHub Actions.</li>
+<li>Designed and built the production AWS infrastructure from scratch
+for a healthcare startup, and owned it from the first design through to
+delivery to the client’s development team.</li>
+<li>Set up separate development, staging and production environments
+with ECS container services, Lambda workflows, API Gateway, RDS
+PostgreSQL, S3 storage and CloudWatch monitoring.</li>
+<li>Built the GitHub Actions CI/CD pipelines for automated testing,
+Docker image builds, infrastructure provisioning and deployments to each
+environment, with secrets kept in SSM Parameter Store and Secrets
+Manager.</li>
+<li>Worked with the client’s team of five to six developers on their
+Django and React applications, covering API contracts, test coverage and
+production readiness.</li>
 </ul>
 <hr />
 <h2 id="open-source-leadership-community">Open-Source Leadership &amp;
 Community</h2>
 <ul>
-<li><strong>Open edX Core Contributor</strong> since January 2025
-(contributing since 2019); on the Open edX maintenance team since 2020
-(edX’s BOM squad, then Arbisoft’s BOM team); member of the Maintenance
-and platform Working Groups, collaborating with globally distributed
-maintainers and steward organizations including Axim Collaborative.</li>
+<li><strong>Open edX Core Contributor</strong> since <a
+href="https://github.com/openedx/axim-engineering/issues/1358">January
+2025</a>, and a contributor since 2019. Part of the Open edX maintenance
+team since 2020, first in edX’s BOM squad and then in Arbisoft’s BOM
+team. Member of the Maintenance and platform Working Groups,
+collaborating with maintainers around the world and with steward
+organizations including Axim Collaborative.</li>
 <li><strong>OSSVitals:</strong> built and maintain the public
-open-source health platform (<a
-href="https://ossvitals.org">ossvitals.org</a>), the evolution of the
-Open edX Repo Health Dashboard, now covering Open edX and Moneta;
-reframes repository maintenance as a measurable, ecosystem-level
-practice.</li>
-<li><strong>Named maintainer of six Open edX packages:</strong>
-django-config-models, django-user-tasks, edx-rest-api-client,
-pytest-repo-health, edx-repo-health, and edx-django-utils.</li>
+open-source health platform at <a
+href="https://ossvitals.org">ossvitals.org</a>. It grew out of the Open
+edX Repo Health Dashboard and now covers <a
+href="https://openedx.ossvitals.org">Open edX</a> and <a
+href="https://moneta.ossvitals.org">Moneta</a>. It grades every
+repository daily, so that maintenance can be measured across a whole
+organization.</li>
+<li><strong>Named maintainer of six Open edX packages:</strong> <a
+href="https://github.com/openedx/django-config-models">django-config-models</a>,
+<a
+href="https://github.com/openedx/django-user-tasks">django-user-tasks</a>,
+<a
+href="https://github.com/openedx/edx-rest-api-client">edx-rest-api-client</a>,
+<a
+href="https://github.com/openedx/pytest-repo-health">pytest-repo-health</a>,
+<a href="https://github.com/openedx/edx-repo-health">edx-repo-health</a>
+and <a
+href="https://github.com/openedx/edx-django-utils">edx-django-utils</a>.</li>
 <li><strong>Incident response, eMudhra CA key compromise (Oct
-2026):</strong> ran the community bulk-upgrade job for certifi, uv, and
-pip across Open edX, reviewed 40 of the 118 certifi pull requests across
-82 repositories, hand-fixed the repositories the job could not patch,
-merged 45 of the 102 merged certifi pull requests (the most of anyone),
-and built a live campaign tracker on OSSVitals during the incident;
-security releases for master and Verawood were ready within about two
-days of public disclosure.</li>
+2026):</strong> ran the <a
+href="https://github.com/openedx/public-engineering/issues/574">community
+bulk-upgrade job</a> for certifi, uv and pip across Open edX. Reviewed
+40 of the 118 certifi pull requests across 82 repositories, fixed by
+hand the repositories the job could not patch, and merged 45 of the 102
+merged pull requests, the most of anyone. Built a live campaign tracker
+on OSSVitals during the incident. Security releases for master and
+Verawood were ready within about two days of public disclosure. The full
+story is in this <a
+href="https://arbisoft.com/blogs/how-a-repository-health-dashboard-helped-open-edx-patch-certifi-in-48-hours">Arbisoft
+article</a>.</li>
 <li><strong>Upstream contributions outside Open edX:</strong> merged
-pull requests in tox, virtualenv, algoliasearch-django,
-django-cache-memoize, swagger2rst, python-cloudflare, and Penpot.</li>
+pull requests in <a
+href="https://github.com/tox-dev/tox/pull/1682">tox</a>, <a
+href="https://github.com/pypa/virtualenv/pull/1953">virtualenv</a>, <a
+href="https://github.com/algolia/algoliasearch-django/pull/316">algoliasearch-django</a>,
+<a
+href="https://github.com/peterbe/django-cache-memoize/pull/51">django-cache-memoize</a>,
+<a
+href="https://github.com/Arello-Mobile/swagger2rst/pull/11">swagger2rst</a>,
+<a
+href="https://github.com/cloudflare/python-cloudflare/pull/156">python-cloudflare</a>
+and <a
+href="https://github.com/penpot/penpot/pull/13052">Penpot</a>.</li>
 <li><strong>Conference speaker:</strong> co-presented “Elevating Open
 edX Development: The Repo Health Dashboard” with Muhammad Soban Javed at
 the Open edX Conference 2024 (July), Stellenbosch, South Africa (<a
