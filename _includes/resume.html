@@ -9,21 +9,21 @@ href="https://linkedin.com/in/meharusama">linkedin.com/in/meharusama</a></p>
 <h2 id="professional-summary">Professional Summary</h2>
 <p>Principal Software Engineer with 8 years building production backend
 systems, cloud-native infrastructure, and AI application platforms in
-Python and Django. Authored <strong>2,000+ pull requests across the
-open-source ecosystem (1,800+ merged)</strong>, including <strong>800+
-merged in Open edX across 140+ repositories</strong> (82 of them in
-2025), and <strong>reviewed 5,600+ pull requests</strong> for
-contributors, driving ecosystem-wide Python, Django, and CI/CD
-modernization. Most recently architected and led delivery of <strong>two
-production AI platforms in a single quarter</strong> — <span
-class="public">an enterprise client’s</span> AI document-validation
-system on AWS (ECS + Lambda + Bedrock) and Moneta’s self-hosted five-app
-platform with <strong>production Model Context Protocol (MCP)
-servers</strong> for Outline, Plane, and SurfSense. Combines deep
-backend engineering with hands-on DevOps and a decade of OSS
-maintenance, repeatedly trusted to take systems from prototype to first
-production release and to integrate LLM capabilities into live
-products.</p>
+Python and Django. Open edX contributor since 2019 and Core Contributor
+since January 2025, with <strong>800+ merged pull requests across 140+
+Open edX repositories</strong> (82 of them in 2025), <strong>1,600+ pull
+requests from other contributors reviewed</strong>, and six Open edX
+packages maintained as named owner. Member of the squad behind the
+ecosystem-wide Python, Django, and CI/CD upgrades, authoring generic
+codemods for them. In the first half of 2026 led two teams to their
+first production releases: <span class="public">an enterprise
+client’s</span> AI document-validation system on AWS (ECS + Lambda +
+Bedrock) and <span class="public">a client’s</span> self-hosted five-app
+platform, including three <strong>Model Context Protocol (MCP)
+servers</strong> (Outline, Plane, SurfSense) extended for production.
+Combines deep backend engineering with hands-on DevOps; repeatedly
+trusted to take systems from prototype to first production release and
+to integrate LLM capabilities into live products.</p>
 <hr />
 <h2 id="core-skills">Core Skills</h2>
 <p><strong>Languages:</strong> Python, Bash, TypeScript, SQL<br />
@@ -35,7 +35,8 @@ architecture</strong>, OAuth-gated MCP proxies, AI-assisted development
 pipelines<br />
 <strong>Cloud &amp; DevOps:</strong> AWS (ECS, EKS, Lambda, API Gateway,
 RDS, Aurora, S3, CloudWatch, Secrets Manager, IAM), GCP (GKE), Docker,
-Docker Compose, Kubernetes, ArgoCD, Ansible<br />
+Docker Compose, Kubernetes, ArgoCD, Ansible, Terraform (deployment
+pipelines), Cloudflare (Workers, Access)<br />
 <strong>CI/CD:</strong> GitHub Actions (reusable workflows, matrix
 strategies, self-hosted Kubernetes runners with autoscaling), GoCD,
 Jenkins, CircleCI, Travis<br />
@@ -44,7 +45,7 @@ Splunk, New Relic<br />
 <strong>Auth &amp; Platform:</strong> OIDC / OAuth2, AWS Cognito,
 multi-tenant authentication<br />
 <strong>Data &amp; Eventing:</strong> Kafka event bus, PostgreSQL,
-Pandas, NumPy, OpenSearch<br />
+MySQL, Snowflake (querying), Pandas, NumPy, OpenSearch<br />
 <strong>Testing:</strong> Pytest, Tox, Django test framework, unit /
 functional / integration testing<br />
 <strong>Frontend:</strong> React.js, TypeScript<br />
@@ -53,9 +54,10 @@ multi-environment promotion, infrastructure-as-code, monitoring and
 observability, technical mentorship</p>
 <hr />
 <h2 id="experience">Experience</h2>
-<h3 id="arbisoft-principal-software-engineer">Arbisoft, Principal
-Software Engineer</h3>
-<p><em>2018 – Present · Lahore, Pakistan</em></p>
+<h3 id="arbisoft">Arbisoft</h3>
+<p><em>July 2018 – Present · Lahore, Pakistan · Principal Software
+Engineer (2024 – present), Senior Software Engineer (2021 – 2024),
+Software Engineer (2018 – 2021)</em></p>
 <p>Progressed from web developer to backend specialist to Principal
 Engineer and Cloud / AI Application Architect, leading production
 delivery across AI, DevOps, and large-scale open-source engagements for
@@ -85,13 +87,20 @@ with a team of six.</li>
 <li>Designed multi-tenant OIDC / Cognito authentication and a Docker
 Compose plus GKE-with-ArgoCD deployment topology across staging and
 production, enforcing a branch-based promotion strategy.</li>
-<li><strong>Authored three production MCP servers — outline-mcp-server,
-plane-mcp-server, and surfsense-mcp-server — exposing platform tools to
-an AI assistant via OAuth / Cognito-gated auth and a stateless
-execute-tool proxy; reused beyond the immediate team.</strong></li>
+<li><strong>Built the Outline MCP server and extended the Plane and
+SurfSense servers for production:</strong> Cognito / OIDC single
+sign-on, a stateless execute-tool proxy for HTTP MCP clients, tool
+allow-lists with read-only and destructive hints, and token-refresh and
+internal-route hardening. Built Outline on FastMCP v3 and an
+MIT-licensed tool set; kept the Plane fork in step with the vendor’s
+upstream releases.</li>
 <li>Built a content-migration tool that preserved page hierarchy,
 formatting, images, diagrams, threaded comments, and original authorship
-for a clean production cutover.</li>
+for a clean production cutover, and re-runnable Jira-to-Plane migration
+tooling on PostgreSQL.</li>
+<li>Root-caused a multi-version database upgrade that failed on staging
+before it reached production, and made the service refuse to start on a
+half-upgraded database.</li>
 <li>Recognized company-wide for leading a first production application
 release (2026).</li>
 </ul>
@@ -108,11 +117,14 @@ edX Ulmo release and published to PyPI.</li>
 used to independently validate the migration.</li>
 </ul>
 <p><strong>Open edX / edX Platform: Backend and Cloud Engineer,
-Open-Source Maintainer</strong> · <em>2019 – Present</em></p>
+Open-Source Contributor</strong> · <em>2019 – Present (Core Contributor
+and package maintainer since 2025)</em></p>
 <ul>
-<li>Led ecosystem-wide Python (3.8 → 3.12) and Django LTS (3.2 → 4.2 →
-5.2) upgrades across dozens to hundreds of repositories, authoring
-generic codemods and reusable “modernizer” tooling.</li>
+<li>Member of the squad that ran the ecosystem-wide Python (3.8 → 3.12)
+and Django LTS (3.2 → 4.2 → 5.2) upgrades across dozens to hundreds of
+repositories. Authored generic codemods and reusable “modernizer”
+tooling, and led three parallel workstreams (Node 20, Python 3.11,
+devstack deprecation).</li>
 <li>Delivered platform migrations: translation API v2 → v3,
 Elasticsearch → OpenSearch, CI Jenkins → GitHub Actions, and
 GitHub-sourced dependencies → PyPI.</li>
@@ -120,30 +132,46 @@ GitHub-sourced dependencies → PyPI.</li>
 rollback for core services); retained past a general contractor
 wind-down specifically to lead the full knowledge-transfer handover to
 the incoming vendor team.</li>
+<li>Shipped index migrations on live MySQL production tables of ~66M,
+~140M and ~1.93B rows for Django 5.2, tested first on a production
+replica; the ~140M-row migration ran in about 4 seconds without locking
+the table.</li>
+<li>Served as on-call engineer in the edX team’s rotation.</li>
+<li>Used Terraform to provision deployment pipelines, and worked with
+Ansible pipelines.</li>
 <li>Authored and reviewed code across multiple core Open edX
 repositories, accumulating <strong>800+ merged pull requests across 140+
 Open edX repositories</strong> since 2019 (235 to edx-platform alone),
 plus <strong>128 merged in the legacy edx organization</strong>.
-Reviewed <strong>5,600+ pull requests</strong> for contributors across
-the ecosystem.</li>
+Reviewed <strong>1,600+ pull requests from other contributors</strong>
+across the Open edX organizations (5,600+ including automated
+dependency-upgrade PRs).</li>
+</ul>
+<h3 id="contract-work-alongside-arbisoft">Contract Work (alongside
+Arbisoft)</h3>
+<p><strong>Covent (formerly Dispo Genius): DevOps Engineer,
+contract</strong> · <em>Oct 2025 – Dec 2025</em></p>
+<ul>
+<li>Owned AWS production infrastructure (ECS Fargate, ALB, RDS / Aurora,
+S3, CloudWatch) with branch-restricted, service-level GitHub Actions
+deployments and dry runs; right-sized RDS, planned Aurora Serverless v2,
+and hardened Secrets Manager isolation, VPCs and security groups.</li>
+</ul>
+<p><strong>Code Khalaq: DevOps Engineer, contract</strong> · <em>Apr
+2025 – Oct 2025</em></p>
+<ul>
+<li>Owned cloud infrastructure, deployments and production reliability
+for a healthcare-domain platform on AWS (ECS, RDS, S3, CloudWatch), with
+GitHub Actions CI/CD, automated container builds, and secrets in SSM
+Parameter Store and Secrets Manager.</li>
 </ul>
 <hr />
 <h2 id="selected-projects">Selected Projects</h2>
 <ul>
-<li><strong>Production MCP Server Fleet:</strong> three OAuth /
-Cognito-gated MCP servers (Outline, Plane, SurfSense) implementing a
-stateless execute-tool proxy pattern — among the first
-production-hardened MCP implementations against real multi-tenant
-applications.</li>
-<li><strong>Enterprise AI Document Validation Platform:</strong> hybrid
-AWS architecture (ECS, Lambda, Bedrock) for LLM-driven document
-verification, taken from prototype to production.</li>
-<li><strong>Five-App Self-Hosted Platform (Moneta):</strong>
-multi-tenant OIDC platform on GKE and ArgoCD with custom MCP integration
-servers.</li>
-<li><strong>Event-Bus Grading Migration (Open edX):</strong> Kafka
-event-bus external grading with custom signals, viewsets, and full test
-coverage; released to PyPI.</li>
+<li><strong>MCP Servers:</strong> built the Outline MCP server (on an
+MIT-licensed tool set) and extended open-source Plane and SurfSense
+servers with OAuth / Cognito-gated single sign-on and a stateless
+execute-tool proxy for multi-tenant self-hosted applications.</li>
 <li><strong>CI Infrastructure Migration and Auto-Scaling:</strong>
 migrated CI from Jenkins to Kubernetes-managed AWS runners with dynamic
 autoscaling via GitHub Actions.</li>
@@ -152,32 +180,34 @@ autoscaling via GitHub Actions.</li>
 <h2 id="open-source-leadership-community">Open-Source Leadership &amp;
 Community</h2>
 <ul>
-<li><strong>Open edX Core Contributor and Maintainer</strong> in the
-Open edX ecosystem; member of the Maintenance and platform Working
-Groups, collaborating with globally distributed maintainers and steward
-organizations including Axim Collaborative.</li>
+<li><strong>Open edX Core Contributor</strong> since January 2025
+(contributing since 2019); on the Open edX maintenance team since 2020
+(edX’s BOM squad, then Arbisoft’s BOM team); member of the Maintenance
+and platform Working Groups, collaborating with globally distributed
+maintainers and steward organizations including Axim Collaborative.</li>
 <li><strong>OSSVitals:</strong> built and maintain the public
 open-source health platform (<a
 href="https://ossvitals.org">ossvitals.org</a>), the evolution of the
-Open edX Repo Health Dashboard, now covering both Open edX and Moneta
-project health; reframes repository maintenance as a measurable,
-ecosystem-level practice.</li>
-<li><strong>Named maintainer of five Open edX packages:</strong>
+Open edX Repo Health Dashboard, now covering Open edX and Moneta;
+reframes repository maintenance as a measurable, ecosystem-level
+practice.</li>
+<li><strong>Named maintainer of six Open edX packages:</strong>
 django-config-models, django-user-tasks, edx-rest-api-client,
-pytest-repo-health, and edx-repo-health.</li>
+pytest-repo-health, edx-repo-health, and edx-django-utils.</li>
 <li><strong>Incident response, eMudhra CA key compromise (Oct
 2026):</strong> ran the community bulk-upgrade job for certifi, uv, and
 pip across Open edX, reviewed 40 of the 118 certifi pull requests across
 82 repositories, hand-fixed the repositories the job could not patch,
+merged 45 of the 102 merged certifi pull requests (the most of anyone),
 and built a live campaign tracker on OSSVitals during the incident;
-security releases for master and Verawood were ready within 48 hours of
-public disclosure.</li>
+security releases for master and Verawood were ready within about two
+days of public disclosure.</li>
 <li><strong>Upstream contributions outside Open edX:</strong> merged
 pull requests in tox, virtualenv, algoliasearch-django,
-django-cache-memoize, swagger2rst, and python-cloudflare.</li>
-<li><strong>Conference speaker:</strong> presented “Elevating Open edX
-Development: The Repo Health Dashboard” at the Open edX Conference 2024,
-Stellenbosch, South Africa (<a
+django-cache-memoize, swagger2rst, python-cloudflare, and Penpot.</li>
+<li><strong>Conference speaker:</strong> co-presented “Elevating Open
+edX Development: The Repo Health Dashboard” with Muhammad Soban Javed at
+the Open edX Conference 2024 (July), Stellenbosch, South Africa (<a
 href="https://www.youtube.com/watch?v=kbt5n8Erv-s">talk
 recording</a>).</li>
 </ul>
@@ -186,11 +216,12 @@ recording</a>).</li>
 <ul>
 <li><strong>Open Source Contributor Award:</strong> Arbisoft, Oct 2026,
 for the eMudhra CA key-compromise response.</li>
-<li><strong>Public credit from Axim Collaborative:</strong> Oct 2026,
-for the eMudhra response, in the Open edX community Slack.</li>
+<li><strong>Public credit from an Axim Collaborative engineer:</strong>
+Kyle McCormick, owner of the incident’s tracking issue, in the Open edX
+community Slack, Oct 2026, for the eMudhra response.</li>
 <li><strong>First Production Release (×2):</strong> recognized
 company-wide for leading two teams to their first production application
-release in a single quarter (Mar 2026 and Jun 2026).</li>
+release (Mar 2026 and Jun 2026).</li>
 <li><strong>Open Source Contribution (×2):</strong> recognized for
 sustained, high-impact open-source contribution.</li>
 <li><strong>Peer Collaboration Recognition:</strong> recognized
