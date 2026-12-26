@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-25",
+  "generated_on": "2026-12-26",
   "merged_by_month": [
     {
       "merged": 29,
@@ -40,10 +40,6 @@
     {
       "merged": 1,
       "month": "2026-01"
-    },
-    {
-      "merged": 2,
-      "month": "2025-12"
     }
   ],
   "recent": [
